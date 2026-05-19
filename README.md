@@ -2,7 +2,7 @@
 
 CS student at TU Berlin interested in Machine Learning, software engineering, and building useful digital products.
 
-I enjoy working on projects that combine clean engineering with data-driven systems — from ML applications to automation tools and workflow-driven software.
+I enjoy working on projects that combine clean engineering with data-driven systems from ML applications to automation tools and workflow-driven software.
 
 Currently exploring:
 - Machine Learning
